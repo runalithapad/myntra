@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <style>
+        img {
+            height: 50px;
+            left: -0px;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        .main {
+            display: flex;
+            background-color: aqua;
+        }
+
+        .center ul {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            font-weight: bold;
+            margin-left: -50px;
+
+        }
+
+        .RIGHT a {
+            color: black;
+            font-size: 21px;
+            
+        }
+
+        .RIGHT {
+            justify-content: center;
+            margin-top: 10px;
+
+        }
+
+        input {
+            height: 25px;
+        }
+
+        .dropdown{
+            position: absolute;
+            /* flex-direction: column; */
+            display: flex;
+            background-color: white;
+            width: 800px;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+
+        .column ul {
+            display: flex;
+            flex-direction: column;
+            /* justify-content: space-around; */
+        }
+
+        .dropdown-main {display: none;}
+
+        .dropdwon-continer:hover .dropdown-main{
+            display: block;
+        }
+        .dropdown-2{
+            position: absolute;
+            /* flex-direction: column; */
+            display: flex;
+            background-color: white;
+            width: 800px;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        .WOMEN ul{
+            display: flex;
+            flex-direction: column;
+        }
+        .dropdown-main-2{
+            display: none;
+        }
+        .dropdwon-continer-2:hover .dropdown-main-2{
+            display: block;
+        }
+        .dropdwon-3{
+            position: absolute;
+            display: flex;
+            background-color: white;
+            width: 800px;
+            justify-content: space-around;
+            margin-top: 20px;
+        
+            
+        }
+        .KIDS ul{
+            display: flex;
+            flex-direction: column;
+        }
+        .dropdwon-main-3{
+            display: none;
+        }
+        .dropdwon-continer-3:hover .dropdwon-main-3{
+            display: block;
+        }
+        .dropdown-4{
+            position: absolute;
+            display: flex;
+            background-color: white;
+            width: 800px;
+            justify-content: space-around;
+            margin-top: 20px;
+            margin-left: -70px;
+        
+        
+        }
+        .HOME ul{
+            display: flex;
+            flex-direction: column;
+        }
+        .dropdown-main-4{
+            display: none;
+        }
+        .dropdwon-continer-4:hover .dropdown-main-4{
+            display: block;
+        }
+        .dropdwon-5{
+            position: absolute;
+            display: flex;
+            background-color: white;
+            width: 800px;
+            justify-content: space-around;
+            margin-top: 20px;
+            margin-left: -100px;
+        
+        }
+        .BEAUTY ul{
+            display: flex;
+            flex-direction: column;
+        }
+        
+        
+        .dropdwon-main-5{
+            display: none;
+        }
+        .dropdwon-continer-5:hover .dropdwon-main-5{
+            display: block;
+        }
+        .dropdwon-6{
+            position: absolute;
+            display: flex;
+            background-color: white;
+            width: 800px;
+            justify-content: space-around;
+            margin-top: 20px;
+            left:-50px
+
+        }
+        .GENZ ul{
+            display: flex;
+            flex-direction: column;
+        }
+        .dropdwon-main-6{
+            display: none;
+        }
+        .dropdwon-continer-6:hover .dropdwon-main-6{
+
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="left">
+            <img src="myntra.avif">
+        </div>
+
+        <div class="center">
+            <ul>
+                <li class="dropdwon-continer">MEN
+                    <div class="dropdown-main">
+                        <div class="dropdown">
+                            <div class="column column1">
+                                <ul>
+                                    <Li style="color: brown;">Topwear</Li>
+                                    <li>T-shirt</li>
+                                    <li>Casual shirts</li>
+                                    <li>Formal shirts</li>
+                                    <li>Sweatshirts</li>
+                                    <li>Sweaters</li>
+                                    <li>Leather jackets</li>
+                                    <li>Blazers &coats</li>
+                                    <li>Suits</li>
+                                    <li>Rainjackets</li>
+                                    <br>
+                                    <hr>
+                                    <Li style="color: brown;">indian&festival wear</Li>
+                                    <li>kurtas & kurta sets</li>
+                                    <li>sherwanis</li>
+                                    <li>nehru jackets</li>
+                                    <li>dhotis</li>
+                                </ul>
+                            </div>
+                            <div class="column column2">
+                                <ul>
+                                    <li style="color: brown;">bootomwear</li>
+                                    <li>jeans</li>
+                                    <li>formal trousers</li>
+                                    <li> casual trousers</li>
+                                    <li>shorts</li>
+                                    <li>trackpants</li>
+                                    <br>
+                                    <hr>
+                                    <li style="color: brown;">innerwear & sleepwear</li>
+                                    <li>boxers</li>
+                                    <li>vests</li>
+                                    <li>sleepwear</li>
+                                    <li>thermalas</li>
+                                </ul>
+                            </div>
+                            <div class="column column3">
+                                <ul>
+                                    <li style="color: brown;">sports & activewear</li>
+                                    <li>sports shoes</li>
+                                    <li>sports sandlas</li>
+                                    <li>active t-shirts</li>
+                                    <li>trackpants & shorts</li>
+                                    <li>tracksuits</li>
+                                    <li>jackets & windbreakers</li>
+                                    <li>swimwaer</li>
+                                    <br>
+                                    <hr>
+                                    <li style="color: brown;">gadgets</li>
+                                    <li>smartwatches</li>
+                                    <li>fitness gadgets</li>
+                                    <li>headphones</li>
+                                    <li>speakers</li>
+                                </ul>
+                            </div>
+                            <div class="column column4">
+                                <ul>
+                                    <li style="color: brown;">Footware</li>
+                                    <li>casual shoes</li>
+                                    <li>sports shoes</li>
+                                    <li>formal shoes</li>
+                                    <li>sneakers</li>
+                                    <li>sandals</li>
+                                    <li>flip flop</li>
+                                    <li>socks</li>
+                                    <br>
+                                    <li style="color: brown;">personal care & grooming</li>
+                                    <br>
+                                    <li style="color: brown;">sunglasses & frames</li>
+                                    <br>
+                                    <li style="color: brown;">watches</li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="dropdwon-continer-2">WOMEN
+                    <Div class="dropdown-main-2">
+                        <div class="dropdown-2">
+                            <div class="WOMEN WOMEN1">
+                               <ul>
+                                <li style="color: rgb(248, 118, 172);">indian &fasion wear</li>
+                                <li>kurtas & suits</li>
+                                <li>kurties, tunics & tops</li>
+                                <li>sarees</li>
+                                <li>ethnic wear</li>
+                                <li>leggings,salwars & churidars</li>
+                                <li>skirts &palazzos</li>
+                                <li>dress materials</li>
+                                <li>lehengs cholis</li>
+                                <li>dupattas & shawals</li>
+                                <li>jackets</li>
+                                <br>
+                                <li style="color: rgb(226, 118, 136);">Belts,scarwes & more</li>
+                                <br>
+                                <li style="color: rgb(226, 118, 136);">watches & wearables</li>
+
+                                
+                               </ul>
+                            </div>
+                            <div class="WOMEN  WOMEN2">
+                                <ul>
+                                    <li style="color: rgb(226, 118, 136);">Western wear</li>
+                                    <li>dresses</li>
+                                    <li>tops</li>
+                                    <li>t-shirts</li>
+                                    <li>jeans</li>
+                                    <li>trousers & capris</li>
+                                    <li>shorts & skirts</li>
+                                    <li>co-ords</li>
+                                    <li>playsuits</li>
+                                    <li>jumpsuits</li>
+                                    <Li>shrugs</Li>
+                                    <li>swaters &sweatshirts</li>
+                                    <li>jackets &coats</li>
+                                    <li>blazers & waistcoats</li>
+                                    <br>
+                                    <li style="color: rgb(226, 118, 136);">Plus size</li>
+
+
+
+                                </ul>
+                            </div>
+                            <div class="WOMEN WOMEN3">
+                                <ul>
+                                    <li style="color: rgb(226, 118, 136);">Maternity</li>
+                                    <br>
+                                    <li style="color: rgb(226, 118, 136);">sunglasses & frames</li>
+                                    <br>
+                                    <li style="color: rgb(226, 118, 136);">Footwear</li>
+                                    <li>flats</li>
+                                    <li>casual shoes</li>
+                                    <li>heels</li>
+                                    <li>formal shoes</li>
+                                    <li>boots</li>
+                                    <li>sports shoes & floaters</li>
+                                    <br>
+                                    <li style="color: rgb(226, 118, 136);">sports & active wear</li>
+                                    <li>clothing</li>
+                                    <li>footwear</li>
+                                    <li>sports accessories</li>
+                                    <li>sports equipment</li>
+
+
+
+
+
+                                </ul>
+                        </div>
+                        <div class="WOMEN WOMEN4">
+                            <ul>
+                                <li style="color: rgb(226, 118, 136);">Lingerie & sleepwear</li>
+                                <li>bras</li>
+                                <li>briefs</li>
+                                <li>shapewear</li>
+                                <li>sleepwear & loungewear</li>
+                                <li>swimwaer</li>
+                                <li>camisoles & thermals</li>
+                                <br>
+                                <li style="color: rgb(226, 118, 136);">Beauty & personal care</li>
+                                <li>makeup</li>
+                                <li>skincare</li>
+                                <li>premium beauty</li>
+                                <li>fragrances</li>
+    
+
+
+
+
+                            </ul>
+                        </div>
+                    </Div>
+                </li>
+                <li class="dropdwon-continer-3">KIDS
+                    <div class="dropdwon-main-3">
+                        <div class="dropdwon-3">
+                            <div class="KIDS KIDS1">
+                                <ul>
+                                    <Li style="color: rgb(243, 70, 70);">Boys Clothing</Li>
+                                    <li>T-shirt</li>
+                                    <li>shirts</li>
+                                    <li>shorts</li>
+                                    <li>Sweatshirts</li>
+                                    <li>Sweaters</li>
+                                    <li>Leather jackets</li>
+                                    <li>Blazers &coats</li>
+                                    <li>Suits</li>
+                                    <li>Rainjackets</li>
+                                
+                                
+                                
+                                    <li>kurtas & kurta sets</li>
+                                    <li>sherwanis</li>
+                                    <li>nehru jackets</li>
+                                    <li>dhotis</li>
+                                </ul>
+                            </div>
+                            <div class="KIDS KIDS2">
+                                <ul>
+                                    <Li style="color: rgb(243, 70, 70);">Girls Clothing</Li>
+                                    <li>dresses</li>
+                                    <li>t-shirts</li>
+                                    <li>shorts</li>
+                                    <li>tops</li>
+                                    <li>lengha choli</li>
+                                    <li>kurts sets</li>
+                                    <li>party wear</li>
+                                    <li>Suits</li>
+                                    <li>tights & leggings</li>
+                                
+                                
+                                
+                                    <li>jeans,trousers &capris</li>
+                                    <li>innerwear& thermals</li>
+                                    <li>nightwaer &thermals</li>
+                                    <li>value packs</li>
+                                    <li>nightwaer &loungwear</li>
+                                </ul>
+
+                            </div>
+                            <div class="KIDS KIDS3">
+                                <ul>
+                                    <Li style="color: rgb(243, 70, 70);">footwear</Li>
+                                    <li>casual shoes</li>
+                                    <li>flipflops</li>
+                                    <li>sports shoes</li>
+                                    <li>flats</li>
+                                    <li>sandlas</li>
+                                    <li>heels</li>
+                                    <li>school shoes</li>
+                                    <li>Suits</li>
+                                    <li>socks</li>
+                                
+                                
+                                
+                                    <li style="color: rgb(243, 70, 70);">Toys & games</li>
+                                    <li>learning & development</li>
+                                    <li>activity toys</li>
+                                    <li>soft toys</li>
+                                    <li>action figure /play set</li>
+                                </ul>
+
+                            </div> 
+                            <div class="KIDS KIDS4">
+                                <ul>
+                                    <Li style="color: rgb(243, 70, 70);">infants</Li>
+                                    <li>bodysuits</li>
+                                    <li>rompers & sleepsuits</li>
+                                    <li>clothing sets</li>
+                                    <li>tshirts & tops</li>
+                                    <li>dresses</li>
+                                    <li>bottom waer</li>
+                                    <li>winter wear</li>
+                                    <li>infant care</li>
+                                    <li>Rain</li>
+                                <br>
+                                <hr>
+                                
+                                
+                                    <li style="color: rgb(243, 70, 70);">home & bath</li>
+                                    <br>
+                                    
+                                    <li style="color: rgb(243, 70, 70);">personal care</li>
+                                </ul>
+                            </div>
+                            
+                                
+                                
+                        </div>
+
+                    
+                    </div>
+                </li>
+                <li class="dropdwon-continer-4">HOME
+                    <div class="dropdown-main-4">
+                        <div  class="dropdown-4">
+                            <div class="HOME HOME1">
+                                <ul>
+                                    <li style="color: rgb(221, 221, 46);">Bed Linen & Furnishing</li>
+                                    <li>Bed Runners</li>
+                                    <li>Mattress protectors</li>
+                                    <li>Bedsheets</li>
+                                    <li>Bedding sets</li>
+                                    <li>Blankets ,Quilts & Dohars</li>
+                                    <li>PIllows & PIllow covers</li>
+                                    <li>Bed covers</li>
+                                    <li>DIwan sets</li>
+                                    <li>Chair pads & covers</li>
+                                    <li>sofa covers</li>
+                                    <br>
+                                    <li style="color:rgb(221, 221, 46)">Flooring</li>
+                                    <li>Floor Runners</li>
+                                    <li>carpet</li>
+                                    <li>floor mats & dhurries</li>
+                                    <li>Door mats</li>
+                              </ul>
+                                    
+                                  
+
+                            </div>
+                            <div class="HOME  HOME2">
+                                <ul>
+                                    <li style="color: rgb(221, 221, 46);">Bath</li>
+                                    <li>Bath towels</li>
+                                    <li>Hand & face towels</li>
+                                    <li>Beach Towels</li>
+                                    <li>Towels sets</li>
+                                    <li>Bath Rugs</li>
+                                    <li>Bath Robes</li>
+                                    <li>Bathroom accessories</li>
+                                    <li>shower curtains</li>
+                                    <li>Chair pads & covers</li>
+                                    <li>sofa covers</li>
+                                    <br>
+                                    <li style="color:rgb(221, 221, 46)">Lamps & Lighting</li>
+                                    <li>Floor Lamps</li>
+                                    <li>ceiling lamps</li>
+                                    <li>Table lamps</li>
+                                    <li>Door mats</li>
+                                    <li>wall lamps</li>
+                                    <li>outdoor lamps</li>
+                                    <li>string lights</li>
+                              </ul>
+                                
+
+                            </div>
+                            <div class="HOME HOME3">
+                                <ul>
+                                    <li style="color: rgb(221, 221, 46);">Home decor</li>
+                                    <li>Plants & planters</li>
+                                    <li>aromas & candlas</li>
+                                    <li>clocks</li>
+                                    <li>Mirrors</li>
+                                    <li>Wall decor</li>
+                                    <li>festive decor</li>
+                                    <li>pooja essentials</li>
+                                    <li>wall shelves</li>
+                                    <li>fountains</li>
+                                    <li>showpieces &vases</li>
+                                    <br>
+                                    <li style="color:rgb(221, 221, 46);">cushions & cushion covers</li>
+                                    <br>
+                                    <hr>
+                                    <li style="color: rgb(221, 221, 46);">curtains</li>
+                                    
+                              </ul>
+                                
+
+                            </div>
+                            <div class="HOME HOME4">
+                                <ul>
+                                    <li style="color: rgb(221, 221, 46);">Forniture</li>
+                                    <br>
+                                    <li style="color: rgb(221, 221, 46);">home gifts sets</li>
+                                    <br>
+                                    <li style="color: rgb(221, 221, 46);">kitchen & table</li>
+                                    <li>table runners</li>
+                                    <li>dinnerware & serveware</li>
+                                    <li>cups and mugs</li>
+                                    <li>bakeware & cookware</li>
+                                    <li>kichen stroge &tools</li>
+                                    <li>bar & deinkware</li>
+                                    <li>table cover & furnishing</li>
+                                    <li>sofa covers</li>
+                                    <br>
+                              </ul>
+                                
+
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="dropdwon-continer-5">BEAUTY
+                    <div class="dropdwon-main-5">
+                        <div class="dropdwon-5">
+                            <div class="BEAUTY BEAUTY1">
+                                <ul>
+                                    <li style="color: rgb(15, 146, 15);">Makeup</li>
+                                    <li>Lipstick</li>
+                                    <li>LIp Gloss</li>
+                                    <li>LIp liner</li>
+                                    <li>mascara</li>
+                                    <li>Eyeliner</li>
+                                    <li>kajal</li>
+                                    <li>eyeshsdow</li>
+                                    <li>foundation</li>
+                                    <li>primer</li>
+                                    <li>concealer</li>
+                                    
+                                    
+                                    <li>compact</li>
+                                    <li>nail polish</li>
+                                    <li>Table lamps</li>
+                                    <li>Door mats</li>
+                                    <li>wall lamps</li>
+                                    <li>outdoor lamps</li>
+                                    <li>string lights</li>
+                              </ul>
+
+                            </div>
+                            <div class="BEAUTY BEAUTY2">
+                                <ul>
+                                    <li style="color: rgb(15, 146, 15);">skincare,bath& body</li>
+                                    <li>face moisturiser</li>
+                                    <li>cleanser</li>
+                                    <li>masks & peel</li>
+                                    <li>sunscreen</li>
+                                    <li>serum</li>
+                                    <li>face wash</li>
+                                    <li>eye cream</li>
+                                    <li>lip balm</li>
+                                    <li>body lotion</li>
+                                    <li>body wash</li>
+                                    <li>body scrub</li>
+                                    <li>hand cream</li>
+                                    <br>
+                                    <li style="color:rgb(15, 146, 15)">BODY care</li>
+                                    <br>
+                                    <li style="color: rgb(15, 146, 15);">Masks</li>
+                                    
+                              </ul>
+
+                            </div>
+                            <div class="BEAUTY BEAUTY3">
+                                <ul>
+                                    <li style="color: rgb(15, 146, 15)">Haircare</li>
+                                    <li>shampoo</li>
+                                    <li>conditioner</li>
+                                    <li>hair cream</li>
+                                    <li>hair oil</li>
+                                    <li>hair gel</li>
+                                    <li>hair color</li>
+                                    <li>hair serum</li>
+                                    <li>hair accessory</li>
+                                    
+                                    <br>
+                                    <li style="color:rgb(15, 146, 15)">Fragrances</li>
+                                    <li>perfume</li>
+                                    <li>deodarant</li>
+                                    <li>body mist</li>
+                                    <li>Door mats</li>
+                
+                              </ul>
+
+                            </div>
+                            <div class="BEAUTY BEAUTY4">
+                                <ul>
+                                    <li style="color: rgb(15, 146, 15);">Appliances</li>
+                                    <li>hair straightener</li>
+                                    <li>Hair dryer</li>
+                                    <li>epliator</li>
+                                    <br>
+                                    <li style="color: rgb(15, 146, 15);">mens's grooming</li>
+                                    <li>trimmers</li>
+                                    <li>Beard oil</li>
+                                    <li>hair wax</li>
+                                    
+                                    
+                                    <br>
+                                    <li style="color:rgb(15, 146, 15)">beauty gift & makeup set</li>
+                                    <li>beauty gift</li>
+                                    <li>makeup kit</li>
+                                    <br>
+                                    <li style="color: rgb(15, 146, 15);">premium beauty</li>
+                                    <br>
+                                    
+                                    <li style="color: rgb(15, 146, 15);">wellness & hygiene</li>
+                                    
+                              </ul>
+
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="dropdwon-continer-6">GENZ
+                    <div class="dropdwon-main-6">
+                        <div class="dropdwon-6">
+                            <div class="GENZ GENZ1">
+                                <ul>
+                                    <li style="color: rgb(15, 146, 15);">womens's Western wear</li>
+                                    <li>Dresses Under $599</li>
+                                    <li>Tops UNder $399</li>
+                                    <li>Jeans Under $599</li>
+                                    <li>Trousers Under $699</li>
+                                    <li>T-shirts Under $299</li>
+                                    <li>SHIRTS Under $499</li>
+                                    <li>skirts under $499</li>
+                                    <li>shorts under $699</li>
+                                    <li>co-ords under $799</li>
+                                    <li>jumpsuits under $899</li>
+                                    
+                                    
+                                    <li>track pants under $699</li>
+                                    <li>jackets under $899</li>
+                                    <li>sweatshirts under $699</li>
+                                    <li>swaters under $899</li>
+                                    
+                              </ul>
+
+
+                            </div>
+                            <div class="GENZ GENZ2">
+                                <ul>
+                                    <li style="color: rgb(15, 146, 15);">women's ethnic wear</li>
+                                    <li>kurtasunder $399</li>
+                                    <li>kurtis under $499</li>
+                                    <li>kurtas sets under $499</li>
+                                    <li>ethnic dresses under $999</li>
+                                    <li>palazzosunder $799</li>
+                                    <br>
+                                    
+                                    
+                                    <li style="color: rgb(15, 146, 15);">lingerie &loungewear</li>
+                                    <li>bras under $399</li>
+                                    <li>night suits under $799</li>
+                                    <li>nightdresses under $999</li>
+                                    <li>lounge pants under $999</li>
+                                    <li>brief under $599</li>
+                                    
+                              </ul>
+
+
+                            </div>
+                            <div class="GENZ GENZ3">
+                                <ul>
+                                    <li style="color: rgb(15, 146, 15);">men's caqsual wear</li>
+                                    <li>t-shirtsunder $299</li>
+                                    <li>shirts under $499</li>
+                                    <li>jeans under $599</li>
+                                    <li>tousers under $699</li>
+                                    <li>shorts under $699</li>
+                                    <li>track pants under $699</li>
+                                    <li>jackets under $899</li>
+                                    <li>sweatshirts under $699</li>
+                                    <li>saweter under $999</li>
+                                    <li>cco-ords under $999</li>
+                                    <br>
+
+                                    
+                                    
+                                    <li style="color: rgb(15, 146, 15);">men's occassion wear</li>
+                                    <li>kurtas under $799</li>
+                                    <li>kurta sets under $999</li>
+                                    
+                              </ul>
+
+
+                            </div>
+                            <div class="GENZ GENZ">
+                                <ul>
+                                    <li style="color: rgb(15, 146, 15);">women's footwear</li>
+                                    <li>heels under $599</li>
+                                    <li>flats under $499</li>
+                                    <li>casual shoes under $699</li>
+                                    <li>sports shoes under $999</li>
+                                    <li>flip flops under $799</li>
+                                    <li>boots under$799</li>
+                                    <li>ballerinas under $799</li>
+                                    <br>
+                                    <li style="color: rgb(15, 146, 15);">men's footwear</li>
+                                    <li>heels under $599</li>
+                                    <li>flats under $499</li>
+                                    <li>casual shoes under $699</li>
+                                    <li>sports shoes under $999</li>
+                                    <li>flip flops under $799</li>
+                                    <li>boots under$799</li>
+                                    <li>ballerinas under $799</li>
+                                    
+                                    
+                                    
+                                    
+                                   
+                              </ul>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <LI>STUDIO</LI>
+            </ul>
+        </div>
+        <DIV class="RIGHT">
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <input type="text" placeholder="search the product">
+            <a href="#"><i class="fa-solid fa-user"></i>profile</a>
+            <a href="#"><i class="fa-regular fa-heart"></i>whishlist</a>
+            <a href="#"><i class="fa-solid fa-bag-shopping"></i>bag</a>
+        </DIV>
+    </div>
+</body>
+
+</html>
